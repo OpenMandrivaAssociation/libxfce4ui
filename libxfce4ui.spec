@@ -15,7 +15,7 @@
 
 Summary:	Various Xfce widgets for Xfce desktop environment
 Name:		libxfce4ui
-Version:	4.20.2
+Version:	4.20.3
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
@@ -133,7 +133,7 @@ Conflicts:	%{_lib}xfce4ui-devel < 4.12.1-1
 Development files and headers for the %{name} library using GTK3.
 
 %files -n %{develname}
-%doc AUTHORS ChangeLog README.md NEWS
+%doc AUTHORS ChangeLog README* NEWS
 %doc %{_datadir}/gtk-doc/html/%{name}/
 %{_libdir}/pkgconfig/libxfce4kbd-private-%{apikbd}.pc
 %{_libdir}/pkgconfig/libxfce4ui-%{api3}.pc
